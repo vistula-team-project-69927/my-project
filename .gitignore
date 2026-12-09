@@ -1,0 +1,6 @@
+# Video build artifacts (never push large MP4s to GitHub)
+_video_build_tmp/
+*.mp4
+__pycache__/
+*.pyc
+.DS_Store
